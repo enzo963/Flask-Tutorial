@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <title>Flask</title>
+</head>
+<body>
+    <!-- This is a comment in Jinja2 or --> 
+    {# This is a comment in Jinja2 #}
+    
+    <h1>{{"Welcome " + first_name + " " + last_name}}</h1>
+    <h1>{{first_name | upper}}  {{last_name | upper}}</h1>
+    <h1>{{first_name | lower}}  {{last_name | lower}}</h1>
+    <h1>{{first_name | title}}  {{last_name | title}}</h1>
+    <h2>{{first_name}} {{last_name}} is learning {{lecture}} course.</h2>
+    <h2>{{first_name}} {{last_name}} lives in {{city}}.</h2>
+    <h2>The price of the course is {{price}}.</h2>
+    <p>GTS included:{{price | int + 90}}</p>
+    <P>And we have {{course | length}} Courses alos DON'T forget.</P>
+</body>
+</html>
